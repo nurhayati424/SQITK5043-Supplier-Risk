@@ -1,0 +1,10 @@
+data/
+*.xlsx
+*.db*
+*.csv
+*.env
+*.txt
+!requirements.txt
+.venv/
+__pycache__/
+.streamlit/
